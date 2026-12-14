@@ -1,4 +1,4 @@
-repository_operating_standard: "2.21.0"
+repository_operating_standard: "2.22.0"
 repository: "lcm1226/kakaotalk-darkmode"
 canonical_engineering_branch: "codex/kakaotalk-filter-lab"
 manifest_path: ".sot/manifest.yaml"
